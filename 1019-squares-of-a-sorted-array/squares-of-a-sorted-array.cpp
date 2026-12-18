@@ -6,8 +6,8 @@ public:
         int j=nums.size()-1;
         int k=nums.size()-1;
         while(i<=j){
-            if(abs(nums[i]) > abs(nums[j])){
-                ans[k]=nums[i]*nums[i];
+            if(abs(nums[i])>abs(nums[j])){
+                ans[k] = nums[i]*nums[i];
                 i++;
             }
             else{
